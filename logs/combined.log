@@ -1,0 +1,475 @@
+{"level":"info","message":"\n ╔══════════════════════════════════════════════════════╗\n ║     DOMAIN+ v26.0 LOCAL + GLOBAL HİBRİT SYSTEM       ║\n ╚══════════════════════════════════════════════════════╝\n","timestamp":"2026-04-11 09:34:20"}
+{"level":"info","message":"🏠 LOCAL PROTOKOLLER BAŞLATILIYOR...","timestamp":"2026-04-11 09:34:20"}
+{"level":"info","message":"🌍 GLOBAL PROTOKOLLER BAŞLATILIYOR...","timestamp":"2026-04-11 09:34:20"}
+{"level":"info","message":"\n 🎉 HİBRİT SİSTEM AKTİF!\n\n LOCAL (127.0.0.1):\n ├── 2600 TCP  PTTP\n ├── 2601 UDP  ZRRPS\n └── 2602 TLS  PHTTPS\n\n GLOBAL (0.0.0.0):  \n ├── 2600 TCP  PTTP-GLOBAL\n ├── 2601 UDP  ZRRPS-GLOBAL\n ├── 2602 TLS  PHTTPS-GLOBAL\n\n TEST LOCAL:  nc 127.0.0.1 2600\n TEST GLOBAL: nc 0.0.0.0 2600\n","timestamp":"2026-04-11 09:34:20"}
+{"level":"info","message":"🏠 LOCAL ZRRPS: 127.0.0.1:2601/udp ✅","timestamp":"2026-04-11 09:34:20"}
+{"level":"info","message":"🌍 GLOBAL ZRRPS: 0.0.0.0:2601/udp ✅","timestamp":"2026-04-11 09:34:20"}
+{"level":"info","message":"🏠 LOCAL PTTP: 127.0.0.1:2600 ✅","timestamp":"2026-04-11 09:34:20"}
+{"level":"info","message":"🔒 PHTTPS ✅ 127.0.0.1:2602 ✅","timestamp":"2026-04-11 09:34:20"}
+{"level":"info","message":"🌍 GLOBAL PTTP: 0.0.0.0:2600 ✅","timestamp":"2026-04-11 09:34:20"}
+{"level":"info","message":"🔒 GLOBAL PHTTPS: 0.0.0.0:2602 TLS ✅","timestamp":"2026-04-11 09:34:20"}
+{"level":"error","message":{"action":"error","error":"Connection timeout","event":"redis"},"timestamp":"2026-04-11 09:34:25"}
+{"level":"error","message":{"action":"error","error":"getaddrinfo ENOTFOUND redis","event":"redis"},"timestamp":"2026-04-11 09:34:27"}
+{"level":"error","message":{"action":"error","error":"getaddrinfo ENOTFOUND redis","event":"redis"},"timestamp":"2026-04-11 09:34:30"}
+{"level":"error","message":{"action":"error","error":"getaddrinfo ENOTFOUND redis","event":"redis"},"timestamp":"2026-04-11 09:34:33"}
+{"level":"error","message":{"action":"error","error":"getaddrinfo ENOTFOUND redis","event":"redis"},"timestamp":"2026-04-11 09:34:37"}
+{"level":"error","message":{"action":"error","error":"getaddrinfo ENOTFOUND redis","event":"redis"},"timestamp":"2026-04-11 09:34:40"}
+{"level":"info","message":"\n ╔══════════════════════════════════════════════════════╗\n ║     DOMAIN+ v26.0 LOCAL + GLOBAL HİBRİT SYSTEM       ║\n ╚══════════════════════════════════════════════════════╝\n","timestamp":"2026-04-11 09:34:42"}
+{"level":"info","message":"🏠 LOCAL PROTOKOLLER BAŞLATILIYOR...","timestamp":"2026-04-11 09:34:42"}
+{"level":"info","message":"🌍 GLOBAL PROTOKOLLER BAŞLATILIYOR...","timestamp":"2026-04-11 09:34:42"}
+{"level":"info","message":"\n 🎉 HİBRİT SİSTEM AKTİF!\n\n LOCAL (127.0.0.1):\n ├── 2600 TCP  PTTP\n ├── 2601 UDP  ZRRPS\n └── 2602 TLS  PHTTPS\n\n GLOBAL (0.0.0.0):  \n ├── 2600 TCP  PTTP-GLOBAL\n ├── 2601 UDP  ZRRPS-GLOBAL\n ├── 2602 TLS  PHTTPS-GLOBAL\n\n TEST LOCAL:  nc 127.0.0.1 2600\n TEST GLOBAL: nc 0.0.0.0 2600\n","timestamp":"2026-04-11 09:34:42"}
+{"level":"error","message":{"action":"server_error","error":"bind EADDRINUSE 127.0.0.1:2601","event":"zrrps"},"timestamp":"2026-04-11 09:34:42"}
+{"level":"error","message":{"action":"server_error","error":"bind EADDRINUSE 0.0.0.0:2601","event":"zrrps_global"},"timestamp":"2026-04-11 09:34:42"}
+{"level":"error","message":{"action":"server_error","error":"listen EADDRINUSE: address already in use 127.0.0.1:2600","event":"pttp"},"timestamp":"2026-04-11 09:34:42"}
+{"level":"error","message":{"action":"server_error","error":"listen EADDRINUSE: address already in use 127.0.0.1:2602","event":"phttps"},"timestamp":"2026-04-11 09:34:42"}
+{"level":"error","message":{"action":"server_error","error":"listen EADDRINUSE: address already in use 0.0.0.0:2600","event":"pttp_global"},"timestamp":"2026-04-11 09:34:42"}
+{"level":"error","message":{"action":"server_error","error":"listen EADDRINUSE: address already in use 0.0.0.0:2602","event":"phttps_global"},"timestamp":"2026-04-11 09:34:42"}
+{"level":"error","message":{"action":"error","error":"Connection timeout","event":"redis"},"timestamp":"2026-04-11 09:34:47"}
+{"level":"error","message":{"action":"error","error":"Connection timeout","event":"redis"},"timestamp":"2026-04-11 09:34:47"}
+{"level":"error","message":{"action":"error","error":"getaddrinfo ENOTFOUND redis","event":"redis"},"timestamp":"2026-04-11 09:34:50"}
+{"level":"warn","message":"⚠️ MongoDB yok, memory kullanılıyor","timestamp":"2026-04-11 09:34:50"}
+{"level":"error","message":{"action":"error","error":"getaddrinfo ENOTFOUND redis","event":"redis"},"timestamp":"2026-04-11 09:34:52"}
+{"level":"error","message":{"action":"error","error":"getaddrinfo ENOTFOUND redis","event":"redis"},"timestamp":"2026-04-11 09:34:53"}
+{"level":"error","message":{"action":"error","error":"getaddrinfo ENOTFOUND redis","event":"redis"},"timestamp":"2026-04-11 09:34:56"}
+{"level":"error","message":{"action":"error","error":"getaddrinfo ENOTFOUND redis","event":"redis"},"timestamp":"2026-04-11 09:34:56"}
+{"level":"error","message":{"action":"error","error":"getaddrinfo ENOTFOUND redis","event":"redis"},"timestamp":"2026-04-11 09:34:59"}
+{"level":"error","message":{"action":"error","error":"getaddrinfo ENOTFOUND redis","event":"redis"},"timestamp":"2026-04-11 09:35:01"}
+{"level":"error","message":{"action":"error","error":"getaddrinfo ENOTFOUND redis","event":"redis"},"timestamp":"2026-04-11 09:35:03"}
+{"level":"error","message":{"action":"error","error":"Connection timeout","event":"redis"},"timestamp":"2026-04-11 09:35:09"}
+{"level":"error","message":{"action":"error","error":"Connection timeout","event":"redis"},"timestamp":"2026-04-11 09:35:09"}
+{"level":"warn","message":"⚠️ MongoDB yok, memory kullanılıyor","timestamp":"2026-04-11 09:35:12"}
+{"level":"error","message":{"action":"error","error":"getaddrinfo ENOTFOUND redis","event":"redis"},"timestamp":"2026-04-11 09:35:13"}
+{"level":"error","message":{"action":"error","error":"getaddrinfo ENOTFOUND redis","event":"redis"},"timestamp":"2026-04-11 09:35:14"}
+{"level":"error","message":{"action":"error","error":"getaddrinfo ENOTFOUND redis","event":"redis"},"timestamp":"2026-04-11 09:35:18"}
+{"level":"error","message":{"action":"error","error":"getaddrinfo ENOTFOUND redis","event":"redis"},"timestamp":"2026-04-11 09:35:23"}
+{"level":"error","message":{"action":"error","error":"Connection timeout","event":"redis"},"timestamp":"2026-04-11 09:35:30"}
+{"level":"error","message":{"action":"error","error":"getaddrinfo ENOTFOUND redis","event":"redis"},"timestamp":"2026-04-11 09:35:35"}
+{"level":"error","message":{"action":"error","error":"getaddrinfo ENOTFOUND redis","event":"redis"},"timestamp":"2026-04-11 09:35:40"}
+{"level":"error","message":{"action":"error","error":"getaddrinfo ENOTFOUND redis","event":"redis"},"timestamp":"2026-04-11 09:35:45"}
+{"level":"error","message":{"action":"error","error":"Connection timeout","event":"redis"},"timestamp":"2026-04-11 09:35:52"}
+{"level":"error","message":{"action":"error","error":"getaddrinfo ENOTFOUND redis","event":"redis"},"timestamp":"2026-04-11 09:35:57"}
+{"level":"error","message":{"action":"error","error":"getaddrinfo ENOTFOUND redis","event":"redis"},"timestamp":"2026-04-11 09:36:01"}
+{"level":"error","message":{"action":"error","error":"getaddrinfo ENOTFOUND redis","event":"redis"},"timestamp":"2026-04-11 09:36:06"}
+{"level":"error","message":{"action":"error","error":"Connection timeout","event":"redis"},"timestamp":"2026-04-11 09:36:13"}
+{"level":"error","message":{"action":"error","error":"getaddrinfo ENOTFOUND redis","event":"redis"},"timestamp":"2026-04-11 09:36:18"}
+2026-04-11 09:36:52 [info]: 
+ ╔══════════════════════════════════════════════════════╗
+ ║     DOMAIN+ v26.0 LOCAL + GLOBAL HİBRİT SYSTEM       ║
+ ╚══════════════════════════════════════════════════════╝
+
+2026-04-11 09:36:52 [info]: 🏠 LOCAL PROTOKOLLER BAŞLATILIYOR...
+2026-04-11 09:36:52 [info]: 🌍 GLOBAL PROTOKOLLER BAŞLATILIYOR...
+2026-04-11 09:36:52 [info]: 
+ 🎉 HİBRİT SİSTEM AKTİF!
+
+ LOCAL (127.0.0.1):
+ ├── 2600 TCP  PTTP
+ ├── 2601 UDP  ZRRPS
+ └── 2602 TLS  PHTTPS
+
+ GLOBAL (0.0.0.0):  
+ ├── 2600 TCP  PTTP-GLOBAL
+ ├── 2601 UDP  ZRRPS-GLOBAL
+ ├── 2602 TLS  PHTTPS-GLOBAL
+
+ TEST LOCAL:  nc 127.0.0.1 2600
+ TEST GLOBAL: nc 0.0.0.0 2600
+
+2026-04-11 09:36:52 [info]: 🏠 LOCAL ZRRPS: 127.0.0.1:2601/udp ✅
+2026-04-11 09:36:52 [info]: 🌍 GLOBAL ZRRPS: 0.0.0.0:2601/udp ✅
+2026-04-11 09:36:52 [info]: 🏠 LOCAL PTTP: 127.0.0.1:2600 ✅
+2026-04-11 09:36:52 [info]: 🔒 PHTTPS ✅ 127.0.0.1:2602 ✅
+2026-04-11 09:36:52 [info]: 🌍 GLOBAL PTTP: 0.0.0.0:2600 ✅
+2026-04-11 09:36:52 [info]: 🔒 GLOBAL PHTTPS: 0.0.0.0:2602 TLS ✅
+2026-04-11 09:36:57 [warn]: Redis hata: Connection timeout
+2026-04-11 09:37:00 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:37:03 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:37:06 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:38:01 [info]: 
+ ╔══════════════════════════════════════════════════════╗
+ ║     DOMAIN+ v26.0 LOCAL + GLOBAL HİBRİT SYSTEM       ║
+ ╚══════════════════════════════════════════════════════╝
+
+2026-04-11 09:38:01 [info]: 🏠 LOCAL PROTOKOLLER BAŞLATILIYOR...
+2026-04-11 09:38:01 [info]: 🌍 GLOBAL PROTOKOLLER BAŞLATILIYOR...
+2026-04-11 09:38:01 [info]: 
+ 🎉 HİBRİT SİSTEM AKTİF!
+
+ LOCAL (127.0.0.1):
+ ├── 2600 TCP  PTTP
+ ├── 2601 UDP  ZRRPS
+ └── 2602 TLS  PHTTPS
+
+ GLOBAL (0.0.0.0):  
+ ├── 2600 TCP  PTTP-GLOBAL
+ ├── 2601 UDP  ZRRPS-GLOBAL
+ ├── 2602 TLS  PHTTPS-GLOBAL
+
+ TEST LOCAL:  nc 127.0.0.1 2600
+ TEST GLOBAL: nc 0.0.0.0 2600
+
+2026-04-11 09:38:01 [info]: 🏠 LOCAL ZRRPS: 127.0.0.1:2601/udp ✅
+2026-04-11 09:38:01 [info]: 🌍 GLOBAL ZRRPS: 0.0.0.0:2601/udp ✅
+2026-04-11 09:38:01 [info]: 🏠 LOCAL PTTP: 127.0.0.1:2600 ✅
+2026-04-11 09:38:01 [info]: 🔒 PHTTPS ✅ 127.0.0.1:2602 ✅
+2026-04-11 09:38:01 [info]: 🌍 GLOBAL PTTP: 0.0.0.0:2600 ✅
+2026-04-11 09:38:01 [info]: 🔒 GLOBAL PHTTPS: 0.0.0.0:2602 TLS ✅
+2026-04-11 09:38:06 [warn]: Redis hata: Connection timeout
+2026-04-11 09:38:09 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:38:12 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:38:15 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:38:18 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:38:22 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:38:28 [warn]: Redis hata: Connection timeout
+2026-04-11 09:38:33 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:38:36 [warn]: [object Object]
+2026-04-11 09:38:38 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:38:43 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:38:50 [warn]: Redis hata: Connection timeout
+2026-04-11 09:38:55 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:39:00 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:39:04 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:39:11 [warn]: Redis hata: Connection timeout
+2026-04-11 09:39:16 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:39:21 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:39:26 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:39:33 [warn]: Redis hata: Connection timeout
+2026-04-11 09:39:38 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:39:42 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:39:47 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:39:54 [warn]: Redis hata: Connection timeout
+2026-04-11 09:39:59 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:40:04 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:40:05 [info]: ℹ️ SSL sertifika yok, sadece HTTP
+2026-04-11 09:40:05 [error]: [object Object]
+2026-04-11 09:40:05 [error]: [object Object]
+2026-04-11 09:40:06 [error]: [object Object]
+2026-04-11 09:40:06 [info]: 
+ ╔══════════════════════════════════════════════════════╗
+ ║     DOMAIN+ WEB SERVER AKTİF                   ║
+ ╚══════════════════════════════════════════════════════╝
+ 🌐 Server: http://0.0.0.0:8080
+ 
+ 📱 BROWSER TESTLERİ:
+ http://localhost:8080                          → index.html
+ http://teknoloji.localhost:8080                → teknoloji.html
+ http://yazilim.teknoloji.localhost:8080         → yazilim.html  
+ http://python.yazilim.teknoloji.localhost:8080  → python.html
+ http://test.localhost:8080                      → test.html
+ 
+ 🎯 PROTOKOLLER:
+ nc 127.0.0.1 2600    # PTTP
+ nc -u 127.0.0.1 2601 # ZRRPS
+  
+2026-04-11 09:40:09 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:40:16 [warn]: Redis hata: Connection timeout
+2026-04-11 09:40:21 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:40:26 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:40:30 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:40:37 [warn]: Redis hata: Connection timeout
+2026-04-11 09:40:42 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:40:47 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:40:52 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:40:59 [warn]: Redis hata: Connection timeout
+2026-04-11 09:41:04 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:41:09 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+{"level":"info","message":"ℹ️ SSL sertifika yok, sadece HTTP"}
+{"level":"error","message":{"action":"server_error","error":"bind EADDRINUSE 127.0.0.1:2601","event":"zrrps"}}
+{"level":"error","message":{"action":"server_error","error":"listen EADDRINUSE: address already in use 127.0.0.1:2600","event":"pttp"}}
+{"level":"error","message":{"action":"server_error","error":"listen EADDRINUSE: address already in use 127.0.0.1:2602","event":"phttps"}}
+{"level":"info","message":"\n ╔══════════════════════════════════════════════════════╗\n ║     DOMAIN+ WEB SERVER AKTİF                   ║\n ╚══════════════════════════════════════════════════════╝\n 🌐 Server: http://0.0.0.0:8080\n \n 📱 BROWSER TESTLERİ:\n http://localhost:8080                          → index.html\n http://teknoloji.localhost:8080                → teknoloji.html\n http://yazilim.teknoloji.localhost:8080         → yazilim.html  \n http://python.yazilim.teknoloji.localhost:8080  → python.html\n http://test.localhost:8080                      → test.html\n \n 🎯 PROTOKOLLER:\n nc 127.0.0.1 2600    # PTTP\n nc -u 127.0.0.1 2601 # ZRRPS\n  "}
+2026-04-11 09:41:13 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:41:21 [warn]: Redis hata: Connection timeout
+2026-04-11 09:41:25 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:41:30 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:41:35 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:41:42 [warn]: Redis hata: Connection timeout
+2026-04-11 09:41:47 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:41:52 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:41:57 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+2026-04-11 09:42:04 [warn]: Redis hata: Connection timeout
+2026-04-11 09:42:08 [warn]: Redis hata: getaddrinfo ENOTFOUND redis
+{"level":"info","message":"\n ╔══════════════════════════════════════════════════════╗\n ║     DOMAIN+ v26.0 LOCAL + GLOBAL HİBRİT SYSTEM       ║\n ╚══════════════════════════════════════════════════════╝\n"}
+{"level":"info","message":"🏠 LOCAL PROTOKOLLER BAŞLATILIYOR..."}
+{"level":"info","message":"🌍 GLOBAL PROTOKOLLER BAŞLATILIYOR..."}
+{"level":"info","message":"\n 🎉 HİBRİT SİSTEM AKTİF!\n\n LOCAL (127.0.0.1):\n ├── 2600 TCP  PTTP\n ├── 2601 UDP  ZRRPS\n └── 2602 TLS  PHTTPS\n\n GLOBAL (0.0.0.0):  \n ├── 2600 TCP  PTTP-GLOBAL\n ├── 2601 UDP  ZRRPS-GLOBAL\n ├── 2602 TLS  PHTTPS-GLOBAL\n\n TEST LOCAL:  nc 127.0.0.1 2600\n TEST GLOBAL: nc 0.0.0.0 2600\n"}
+{"level":"info","message":"🏠 LOCAL ZRRPS: 127.0.0.1:2601/udp ✅"}
+{"level":"info","message":"🌍 GLOBAL ZRRPS: 0.0.0.0:2601/udp ✅"}
+{"level":"info","message":"🏠 LOCAL PTTP: 127.0.0.1:2600 ✅ (39 nodes registered)"}
+{"level":"info","message":"   Test: echo \"PTTP:260:1:5d2e049660663edd998593988c4408c9:teknoloji\" | nc 127.0.0.1 2600"}
+{"level":"info","message":"🔒 PHTTPS ✅ 127.0.0.1:2602 ✅"}
+{"level":"info","message":"🌍 GLOBAL PTTP: 0.0.0.0:2600 ✅ (0 known nodes)"}
+{"level":"info","message":"   Test: echo \"PTTP:260:1:4a573f19df05701261841894110bb6fc:teknoloji\" | nc localhost 2600"}
+{"level":"info","message":"🔒 GLOBAL PHTTPS: 0.0.0.0:2602 TLS ✅"}
+{"level":"warn","message":"Redis hata: Connection timeout"}
+{"level":"warn","message":"Redis hata: getaddrinfo ENOTFOUND redis"}
+{"level":"warn","message":"Redis hata: getaddrinfo ENOTFOUND redis"}
+{"level":"warn","message":"Redis hata: getaddrinfo ENOTFOUND redis"}
+{"level":"info","message":"\n ╔══════════════════════════════════════════════════════╗\n ║     DOMAIN+ v26.1 LOCAL + GLOBAL HİBRİT SYSTEM       ║\n ╚══════════════════════════════════════════════════════╝\n"}
+{"level":"info","message":"🏠 LOCAL PROTOKOLLER BAŞLATILIYOR..."}
+{"level":"info","message":"🌍 GLOBAL PROTOKOLLER BAŞLATILIYOR..."}
+{"level":"info","message":"🔗 P2P SENKRONİZASYON BAŞLATILIYOR..."}
+{"level":"info","message":"P2P Sync başlatıldı (Node: 4454c412...)"}
+{"level":"info","message":"\n 🎉 HİBRİT SİSTEM AKTİF!\n\n LOCAL (127.0.0.1):\n ├── 2600 TCP  PTTP\n ├── 2601 UDP  ZRRPS\n └── 2602 TLS  PHTTPS\n\n GLOBAL (0.0.0.0):  \n ├── 2600 TCP  PTTP-GLOBAL\n ├── 2601 UDP  ZRRPS-GLOBAL\n ├── 2602 TLS  PHTTPS-GLOBAL\n ├── 2700 TCP  P2P-TCP\n └── 2701 UDP  P2P-UDP\n\n TEST LOCAL:  echo \"PTTP:260:1:{session}:teknoloji\" | nc 127.0.0.1 2600\n TEST GLOBAL: echo \"PTTP:260:1:{session}:teknoloji\" | nc localhost 2600\n"}
+{"level":"info","message":"🏠 LOCAL PROTOKOLLER BAŞLATILIYOR..."}
+{"level":"info","message":"🌍 GLOBAL PROTOKOLLER BAŞLATILIYOR..."}
+{"level":"info","message":"\n 🎉 HİBRİT SİSTEM AKTİF!\n\n LOCAL (127.0.0.1):\n ├── 2600 TCP  PTTP\n ├── 2601 UDP  ZRRPS\n └── 2602 TLS  PHTTPS\n\n GLOBAL (0.0.0.0):  \n ├── 2600 TCP  PTTP-GLOBAL\n ├── 2601 UDP  ZRRPS-GLOBAL\n ├── 2602 TLS  PHTTPS-GLOBAL\n\n TEST LOCAL:  nc 127.0.0.1 2600\n TEST GLOBAL: nc 0.0.0.0 2600\n"}
+{"level":"info","message":"🏠 LOCAL ZRRPS: 127.0.0.1:2601/udp ✅"}
+{"level":"info","message":"🌍 GLOBAL ZRRPS: 0.0.0.0:2601/udp ✅"}
+{"level":"info","message":"P2P UDP: 0.0.0.0:2701 ✅"}
+{"level":"error","message":{"action":"server_error","error":"bind EADDRINUSE 127.0.0.1:2601","event":"zrrps"}}
+{"level":"error","message":{"action":"server_error","error":"bind EADDRINUSE 0.0.0.0:2601","event":"zrrps_global"}}
+{"level":"info","message":"🏠 LOCAL PTTP: 127.0.0.1:2600 ✅ (39 nodes registered)"}
+{"level":"info","message":"   Test: echo \"PTTP:260:1:a4b0ca522578bb446d18a680b3327742:teknoloji\" | nc 127.0.0.1 2600"}
+{"level":"info","message":"🔒 PHTTPS ✅ 127.0.0.1:2602 ✅ (TLS encrypted)"}
+{"level":"info","message":"   Test: echo \"PHTTPS:260:1:975fb42f1809e3ad3484f2cb3793dd22:teknoloji\" | nc 127.0.0.1 2602"}
+{"level":"info","message":"🌍 GLOBAL PTTP: 0.0.0.0:2600 ✅ (0 known nodes)"}
+{"level":"info","message":"   Test: echo \"PTTP:260:1:5cc3086a25a97243664cf3189d38294e:teknoloji\" | nc localhost 2600"}
+{"level":"info","message":"🔒 GLOBAL PHTTPS: 0.0.0.0:2602 TLS ✅"}
+{"level":"info","message":"P2P TCP: 0.0.0.0:2700 ✅"}
+{"level":"error","message":{"action":"server_error","error":"listen EADDRINUSE: address already in use 127.0.0.1:2600","event":"pttp"}}
+{"level":"error","message":{"action":"server_error","error":"listen EADDRINUSE: address already in use 127.0.0.1:2602","event":"phttps"}}
+{"level":"error","message":{"action":"server_error","error":"listen EADDRINUSE: address already in use 0.0.0.0:2600","event":"pttp_global"}}
+{"level":"error","message":{"action":"server_error","error":"listen EADDRINUSE: address already in use 0.0.0.0:2602","event":"phttps_global"}}
+{"level":"warn","message":"Redis hata: Connection timeout"}
+{"level":"warn","message":"Redis hata: getaddrinfo ENOTFOUND redis"}
+{"level":"info","message":"\n ╔══════════════════════════════════════════════════════╗\n ║     DOMAIN+ v26.1 LOCAL + GLOBAL HİBRİT SYSTEM       ║\n ╚══════════════════════════════════════════════════════╝\n"}
+{"level":"info","message":"🏠 LOCAL PROTOKOLLER BAŞLATILIYOR..."}
+{"level":"info","message":"🌍 GLOBAL PROTOKOLLER BAŞLATILIYOR..."}
+{"level":"info","message":"🔗 P2P SENKRONİZASYON BAŞLATILIYOR..."}
+{"level":"info","message":"P2P Sync başlatıldı (Node: f8e2f724...)"}
+{"level":"info","message":"\n 🎉 HİBRİT SİSTEM AKTİF!\n\n LOCAL (127.0.0.1):\n ├── 2600 TCP  PTTP\n ├── 2601 UDP  ZRRPS\n └── 2602 TLS  PHTTPS\n\n GLOBAL (0.0.0.0):  \n ├── 2600 TCP  PTTP-GLOBAL\n ├── 2601 UDP  ZRRPS-GLOBAL\n ├── 2602 TLS  PHTTPS-GLOBAL\n ├── 2700 TCP  P2P-TCP\n └── 2701 UDP  P2P-UDP\n\n TEST LOCAL:  echo \"PTTP:260:1:{session}:teknoloji\" | nc 127.0.0.1 2600\n TEST GLOBAL: echo \"PTTP:260:1:{session}:teknoloji\" | nc localhost 2600\n"}
+{"level":"info","message":"🏠 LOCAL PROTOKOLLER BAŞLATILIYOR..."}
+{"level":"info","message":"🌍 GLOBAL PROTOKOLLER BAŞLATILIYOR..."}
+{"level":"info","message":"\n 🎉 HİBRİT SİSTEM AKTİF!\n\n LOCAL (127.0.0.1):\n ├── 2600 TCP  PTTP\n ├── 2601 UDP  ZRRPS\n └── 2602 TLS  PHTTPS\n\n GLOBAL (0.0.0.0):  \n ├── 2600 TCP  PTTP-GLOBAL\n ├── 2601 UDP  ZRRPS-GLOBAL\n ├── 2602 TLS  PHTTPS-GLOBAL\n\n TEST LOCAL:  nc 127.0.0.1 2600\n TEST GLOBAL: nc 0.0.0.0 2600\n"}
+{"level":"info","message":"🏠 LOCAL ZRRPS: 127.0.0.1:2601/udp ✅"}
+{"level":"info","message":"🌍 GLOBAL ZRRPS: 0.0.0.0:2601/udp ✅"}
+{"level":"info","message":"P2P UDP: 0.0.0.0:2701 ✅"}
+{"level":"error","message":{"action":"server_error","error":"bind EADDRINUSE 127.0.0.1:2601","event":"zrrps"}}
+{"level":"error","message":{"action":"server_error","error":"bind EADDRINUSE 0.0.0.0:2601","event":"zrrps_global"}}
+{"level":"info","message":"🏠 LOCAL PTTP: 127.0.0.1:2600 ✅ (39 nodes registered)"}
+{"level":"info","message":"   Test: echo \"PTTP:260:1:e94d94cbfce0d34758db7c565af830b1:teknoloji\" | nc 127.0.0.1 2600"}
+{"level":"info","message":"🔒 PHTTPS ✅ 127.0.0.1:2602 ✅ (TLS encrypted)"}
+{"level":"info","message":"   Test: echo \"PHTTPS:260:1:89e189b89dd2058556a47b71d6bf2303:teknoloji\" | nc 127.0.0.1 2602"}
+{"level":"info","message":"🌍 GLOBAL PTTP: 0.0.0.0:2600 ✅ (0 known nodes)"}
+{"level":"info","message":"   Test: echo \"PTTP:260:1:8ab315521184dff2bf2ca1006ab127a2:teknoloji\" | nc localhost 2600"}
+{"level":"info","message":"🔒 GLOBAL PHTTPS: 0.0.0.0:2602 TLS ✅"}
+{"level":"info","message":"P2P TCP: 0.0.0.0:2700 ✅"}
+{"level":"error","message":{"action":"server_error","error":"listen EADDRINUSE: address already in use 127.0.0.1:2600","event":"pttp"}}
+{"level":"error","message":{"action":"server_error","error":"listen EADDRINUSE: address already in use 127.0.0.1:2602","event":"phttps"}}
+{"level":"error","message":{"action":"server_error","error":"listen EADDRINUSE: address already in use 0.0.0.0:2600","event":"pttp_global"}}
+{"level":"error","message":{"action":"server_error","error":"listen EADDRINUSE: address already in use 0.0.0.0:2602","event":"phttps_global"}}
+{"level":"warn","message":"Redis hata: Connection timeout"}
+{"level":"warn","message":"Redis hata: getaddrinfo ENOTFOUND redis"}
+{"level":"warn","message":"Redis hata: getaddrinfo ENOTFOUND redis"}
+{"level":"warn","message":"Redis hata: getaddrinfo ENOTFOUND redis"}
+{"level":"warn","message":"Redis hata: getaddrinfo ENOTFOUND redis"}
+{"level":"warn","message":"Redis hata: getaddrinfo ENOTFOUND redis"}
+{"level":"warn","message":"Redis hata: Connection timeout"}
+{"level":"warn","message":"Redis hata: getaddrinfo ENOTFOUND redis"}
+{"level":"warn","message":"Redis hata: getaddrinfo ENOTFOUND redis"}
+{"level":"warn","message":"Redis hata: getaddrinfo ENOTFOUND redis"}
+{"level":"warn","message":"Redis hata: Connection timeout"}
+{"level":"warn","message":"Redis hata: getaddrinfo ENOTFOUND redis"}
+{"level":"warn","message":"Redis hata: getaddrinfo ENOTFOUND redis"}
+{"level":"warn","message":"Redis hata: getaddrinfo ENOTFOUND redis"}
+{"level":"info","message":"\n ╔══════════════════════════════════════════════════════╗\n ║     DOMAIN+ v26.1 LOCAL + GLOBAL HİBRİT SYSTEM       ║\n ╚══════════════════════════════════════════════════════╝\n"}
+{"level":"info","message":"🏠 LOCAL PROTOKOLLER BAŞLATILIYOR..."}
+{"level":"info","message":"🌍 GLOBAL PROTOKOLLER BAŞLATILIYOR..."}
+{"level":"info","message":"🔗 P2P SENKRONİZASYON BAŞLATILIYOR..."}
+{"level":"info","message":"P2P Sync başlatıldı (Node: c04d8c68...)"}
+{"level":"info","message":"\n 🎉 HİBRİT SİSTEM AKTİF!\n\n LOCAL (127.0.0.1):\n ├── 2600 TCP  PTTP\n ├── 2601 UDP  ZRRPS\n └── 2602 TLS  PHTTPS\n\n GLOBAL (0.0.0.0):  \n ├── 2600 TCP  PTTP-GLOBAL\n ├── 2601 UDP  ZRRPS-GLOBAL\n ├── 2602 TLS  PHTTPS-GLOBAL\n ├── 2700 TCP  P2P-TCP\n └── 2701 UDP  P2P-UDP\n\n TEST LOCAL:  echo \"PTTP:260:1:{session}:teknoloji\" | nc 127.0.0.1 2600\n TEST GLOBAL: echo \"PTTP:260:1:{session}:teknoloji\" | nc localhost 2600\n"}
+{"level":"info","message":"🏠 LOCAL PROTOKOLLER BAŞLATILIYOR..."}
+{"level":"info","message":"🌍 GLOBAL PROTOKOLLER BAŞLATILIYOR..."}
+{"level":"info","message":"\n 🎉 HİBRİT SİSTEM AKTİF!\n\n LOCAL (127.0.0.1):\n ├── 2600 TCP  PTTP\n ├── 2601 UDP  ZRRPS\n └── 2602 TLS  PHTTPS\n\n GLOBAL (0.0.0.0):  \n ├── 2600 TCP  PTTP-GLOBAL\n ├── 2601 UDP  ZRRPS-GLOBAL\n ├── 2602 TLS  PHTTPS-GLOBAL\n\n TEST LOCAL:  nc 127.0.0.1 2600\n TEST GLOBAL: nc 0.0.0.0 2600\n"}
+{"level":"info","message":"🏠 LOCAL ZRRPS: 127.0.0.1:2601/udp ✅"}
+{"level":"info","message":"🌍 GLOBAL ZRRPS: 0.0.0.0:2601/udp ✅"}
+{"level":"info","message":"P2P UDP: 0.0.0.0:2701 ✅"}
+{"level":"error","message":{"action":"server_error","error":"bind EADDRINUSE 127.0.0.1:2601","event":"zrrps"}}
+{"level":"error","message":{"action":"server_error","error":"bind EADDRINUSE 0.0.0.0:2601","event":"zrrps_global"}}
+{"level":"info","message":"🏠 LOCAL PTTP: 127.0.0.1:2600 ✅ (39 nodes registered)"}
+{"level":"info","message":"   Test: echo \"PTTP:260:1:ddae19365aa34f50b9dc66926f94a3e2:teknoloji\" | nc 127.0.0.1 2600"}
+{"level":"info","message":"🔒 PHTTPS ✅ 127.0.0.1:2602 ✅ (TLS encrypted)"}
+{"level":"info","message":"   Test: echo \"PHTTPS:260:1:3af107a2cf14ef0c13fa11db58834e43:teknoloji\" | nc 127.0.0.1 2602"}
+{"level":"info","message":"🌍 GLOBAL PTTP: 0.0.0.0:2600 ✅ (0 known nodes)"}
+{"level":"info","message":"   Test: echo \"PTTP:260:1:ec0f07bf68e51c11867598024d0a46b0:teknoloji\" | nc localhost 2600"}
+{"level":"info","message":"🔒 GLOBAL PHTTPS: 0.0.0.0:2602 TLS ✅"}
+{"level":"info","message":"P2P TCP: 0.0.0.0:2700 ✅"}
+{"level":"error","message":{"action":"server_error","error":"listen EADDRINUSE: address already in use 127.0.0.1:2600","event":"pttp"}}
+{"level":"error","message":{"action":"server_error","error":"listen EADDRINUSE: address already in use 127.0.0.1:2602","event":"phttps"}}
+{"level":"error","message":{"action":"server_error","error":"listen EADDRINUSE: address already in use 0.0.0.0:2600","event":"pttp_global"}}
+{"level":"error","message":{"action":"server_error","error":"listen EADDRINUSE: address already in use 0.0.0.0:2602","event":"phttps_global"}}
+{"level":"info","message":"\n ╔══════════════════════════════════════════════════════╗\n ║     DOMAIN+ v26.2 LOCAL + GLOBAL HİBRİT SYSTEM       ║\n ╚══════════════════════════════════════════════════════╝\n"}
+{"level":"info","message":"🏠 LOCAL PROTOKOLLER BAŞLATILIYOR..."}
+{"level":"info","message":"🌍 GLOBAL PROTOKOLLER BAŞLATILIYOR..."}
+{"level":"info","message":"🔗 P2P SENKRONİZASYON BAŞLATILIYOR..."}
+{"level":"info","message":"P2P Sync başlatıldı (Node: 870ccfb0...)"}
+{"level":"info","message":"\n 🎉 HİBRİT SİSTEM AKTİF!\n\n LOCAL (127.0.0.1):\n ├── 2600 TCP  PTTP\n ├── 2601 UDP  ZRRPS\n └── 2602 TLS  PHTTPS\n\n GLOBAL (0.0.0.0):  \n ├── 2600 TCP  PTTP-GLOBAL\n ├── 2601 UDP  ZRRPS-GLOBAL\n ├── 2602 TLS  PHTTPS-GLOBAL\n ├── 2700 TCP  P2P-TCP\n └── 2701 UDP  P2P-UDP\n\n TEST LOCAL:  echo \"PTTP:260:1:{session}:teknoloji\" | nc 127.0.0.1 2600\n TEST GLOBAL: echo \"PTTP:260:1:{session}:teknoloji\" | nc localhost 2600\n"}
+{"level":"info","message":"🏠 LOCAL ZRRPS: 127.0.0.1:2601/udp ✅"}
+{"level":"info","message":"🌍 GLOBAL ZRRPS: 0.0.0.0:2601/udp ✅"}
+{"level":"info","message":"P2P UDP: 0.0.0.0:2701 ✅"}
+{"level":"info","message":"🏠 LOCAL PTTP: 127.0.0.1:2600 ✅ (39 nodes registered)"}
+{"level":"info","message":"   Test: echo \"PTTP:260:1:5ee581cd1c7fbb043c27548663b6ffac:teknoloji\" | nc 127.0.0.1 2600"}
+{"level":"info","message":"🔒 PHTTPS ✅ 127.0.0.1:2602 ✅ (TLS encrypted)"}
+{"level":"info","message":"   Test: echo \"PHTTPS:260:1:5a12f3cf18fa984e55af3d70ff3c9cad:teknoloji\" | nc 127.0.0.1 2602"}
+{"level":"info","message":"🌍 GLOBAL PTTP: 0.0.0.0:2600 ✅ (0 known nodes)"}
+{"level":"info","message":"   Test: echo \"PTTP:260:1:671e9a1ec24c0a37175ba9ee728b9649:teknoloji\" | nc localhost 2600"}
+{"level":"info","message":"🔒 GLOBAL PHTTPS: 0.0.0.0:2602 TLS ✅"}
+{"level":"info","message":"P2P TCP: 0.0.0.0:2700 ✅"}
+{"level":"info","message":"\n ╔══════════════════════════════════════════════════════╗\n ║     DOMAIN+ v26.2 LOCAL + GLOBAL HİBRİT SYSTEM       ║\n ╚══════════════════════════════════════════════════════╝\n"}
+{"level":"info","message":"🏠 LOCAL PROTOKOLLER BAŞLATILIYOR..."}
+{"level":"info","message":"🌍 GLOBAL PROTOKOLLER BAŞLATILIYOR..."}
+{"level":"info","message":"🔗 P2P SENKRONİZASYON BAŞLATILIYOR..."}
+{"level":"info","message":"P2P Sync başlatıldı (Node: d003aa2a...)"}
+{"level":"info","message":"\n 🎉 HİBRİT SİSTEM AKTİF!\n\n LOCAL (127.0.0.1):\n ├── 2600 TCP  PTTP\n ├── 2601 UDP  ZRRPS\n └── 2602 TLS  PHTTPS\n\n GLOBAL (0.0.0.0):  \n ├── 2600 TCP  PTTP-GLOBAL\n ├── 2601 UDP  ZRRPS-GLOBAL\n ├── 2602 TLS  PHTTPS-GLOBAL\n ├── 2700 TCP  P2P-TCP\n └── 2701 UDP  P2P-UDP\n\n TEST LOCAL:  echo \"PTTP:260:1:{session}:teknoloji\" | nc 127.0.0.1 2600\n TEST GLOBAL: echo \"PTTP:260:1:{session}:teknoloji\" | nc localhost 2600\n"}
+{"level":"info","message":"🏠 LOCAL ZRRPS: 127.0.0.1:2601/udp ✅"}
+{"level":"info","message":"🌍 GLOBAL ZRRPS: 0.0.0.0:2601/udp ✅"}
+{"level":"info","message":"P2P UDP: 0.0.0.0:2701 ✅"}
+{"level":"info","message":"🏠 LOCAL PTTP: 127.0.0.1:2600 ✅ (39 nodes registered)"}
+{"level":"info","message":"   Test: echo \"PTTP:260:1:d75065afe290e780f3a06334659ef1bf:teknoloji\" | nc 127.0.0.1 2600"}
+{"level":"info","message":"🔒 PHTTPS ✅ 127.0.0.1:2602 ✅ (TLS encrypted)"}
+{"level":"info","message":"   Test: echo \"PHTTPS:260:1:726cfbde96bd47762fe7aff86d7ca699:teknoloji\" | nc 127.0.0.1 2602"}
+{"level":"info","message":"🌍 GLOBAL PTTP: 0.0.0.0:2600 ✅ (0 known nodes)"}
+{"level":"info","message":"   Test: echo \"PTTP:260:1:f99e6be6d062b88e9875a4cbd4d318ab:teknoloji\" | nc localhost 2600"}
+{"level":"info","message":"🔒 GLOBAL PHTTPS: 0.0.0.0:2602 TLS ✅"}
+{"level":"info","message":"P2P TCP: 0.0.0.0:2700 ✅"}
+{"level":"info","message":"\n ╔══════════════════════════════════════════════════════╗\n ║     DOMAIN+ v26.2 LOCAL + GLOBAL HİBRİT SYSTEM       ║\n ╚══════════════════════════════════════════════════════╝\n"}
+{"level":"info","message":"🏠 LOCAL PROTOKOLLER BAŞLATILIYOR..."}
+{"level":"info","message":"🌍 GLOBAL PROTOKOLLER BAŞLATILIYOR..."}
+{"level":"info","message":"🔗 P2P SENKRONİZASYON BAŞLATILIYOR..."}
+{"level":"info","message":"P2P Sync başlatıldı (Node: bf663d75...)"}
+{"level":"info","message":"\n 🎉 HİBRİT SİSTEM AKTİF!\n\n LOCAL (127.0.0.1):\n ├── 2600 TCP  PTTP\n ├── 2601 UDP  ZRRPS\n └── 2602 TLS  PHTTPS\n\n GLOBAL (0.0.0.0):  \n ├── 2600 TCP  PTTP-GLOBAL\n ├── 2601 UDP  ZRRPS-GLOBAL\n ├── 2602 TLS  PHTTPS-GLOBAL\n ├── 2700 TCP  P2P-TCP\n └── 2701 UDP  P2P-UDP\n\n TEST LOCAL:  echo \"PTTP:260:1:{session}:teknoloji\" | nc 127.0.0.1 2600\n TEST GLOBAL: echo \"PTTP:260:1:{session}:teknoloji\" | nc localhost 2600\n"}
+{"level":"info","message":"🏠 LOCAL ZRRPS: 127.0.0.1:2601/udp ✅"}
+{"level":"info","message":"🌍 GLOBAL ZRRPS: 0.0.0.0:2601/udp ✅"}
+{"level":"info","message":"P2P UDP: 0.0.0.0:2701 ✅"}
+{"level":"info","message":"🏠 LOCAL PTTP: 127.0.0.1:2600 ✅ (39 nodes registered)"}
+{"level":"info","message":"   Test: echo \"PTTP:260:1:62230338d7f9717807c0479406c0d78a:teknoloji\" | nc 127.0.0.1 2600"}
+{"level":"info","message":"🔒 PHTTPS ✅ 127.0.0.1:2602 ✅ (TLS encrypted)"}
+{"level":"info","message":"   Test: echo \"PHTTPS:260:1:615d325a2e0fd3d2b93a6bed659e0847:teknoloji\" | nc 127.0.0.1 2602"}
+{"level":"info","message":"🌍 GLOBAL PTTP: 0.0.0.0:2600 ✅ (0 known nodes)"}
+{"level":"info","message":"   Test: echo \"PTTP:260:1:fccb518267ec185d69c7149ca1c85688:teknoloji\" | nc localhost 2600"}
+{"level":"info","message":"🔒 GLOBAL PHTTPS: 0.0.0.0:2602 TLS ✅"}
+{"level":"info","message":"P2P TCP: 0.0.0.0:2700 ✅"}
+{"level":"info","message":"\n ╔══════════════════════════════════════════════════════╗\n ║     DOMAIN+ v26.2 LOCAL + GLOBAL HİBRİT SYSTEM       ║\n ╚══════════════════════════════════════════════════════╝\n"}
+{"level":"info","message":"🏠 LOCAL PROTOKOLLER BAŞLATILIYOR..."}
+{"level":"info","message":"🌍 GLOBAL PROTOKOLLER BAŞLATILIYOR..."}
+{"level":"info","message":"🔗 P2P SENKRONİZASYON BAŞLATILIYOR..."}
+{"level":"info","message":"P2P Sync başlatıldı (Node: 6b0873c1...)"}
+{"level":"info","message":"\n 🎉 HİBRİT SİSTEM AKTİF!\n\n LOCAL (127.0.0.1):\n ├── 2600 TCP  PTTP\n ├── 2601 UDP  ZRRPS\n └── 2602 TLS  PHTTPS\n\n GLOBAL (0.0.0.0):  \n ├── 2600 TCP  PTTP-GLOBAL\n ├── 2601 UDP  ZRRPS-GLOBAL\n ├── 2602 TLS  PHTTPS-GLOBAL\n ├── 2700 TCP  P2P-TCP\n └── 2701 UDP  P2P-UDP\n\n TEST LOCAL:  echo \"PTTP:260:1:{session}:teknoloji\" | nc 127.0.0.1 2600\n TEST GLOBAL: echo \"PTTP:260:1:{session}:teknoloji\" | nc localhost 2600\n"}
+{"level":"info","message":"🏠 LOCAL ZRRPS: 127.0.0.1:2601/udp ✅"}
+{"level":"info","message":"🌍 GLOBAL ZRRPS: 0.0.0.0:2601/udp ✅"}
+{"level":"info","message":"P2P UDP: 0.0.0.0:2701 ✅"}
+{"level":"info","message":"🏠 LOCAL PTTP: 127.0.0.1:2600 ✅ (39 nodes registered)"}
+{"level":"info","message":"   Test: echo \"PTTP:260:1:4255dfc2ad994c2ed98a1268895556c8:teknoloji\" | nc 127.0.0.1 2600"}
+{"level":"info","message":"🔒 PHTTPS ✅ 127.0.0.1:2602 ✅ (TLS encrypted)"}
+{"level":"info","message":"   Test: echo \"PHTTPS:260:1:586a646ab6bb90169ca5abba613498b3:teknoloji\" | nc 127.0.0.1 2602"}
+{"level":"info","message":"🌍 GLOBAL PTTP: 0.0.0.0:2600 ✅ (0 known nodes)"}
+{"level":"info","message":"   Test: echo \"PTTP:260:1:c51f0d8e370991a9b14c716a7ad7b906:teknoloji\" | nc localhost 2600"}
+{"level":"info","message":"🔒 GLOBAL PHTTPS: 0.0.0.0:2602 TLS ✅"}
+{"level":"info","message":"P2P TCP: 0.0.0.0:2700 ✅"}
+{"level":"info","message":"\n ╔══════════════════════════════════════════════════════╗\n ║     DOMAIN+ v26.2 LOCAL + GLOBAL HİBRİT SYSTEM       ║\n ╚══════════════════════════════════════════════════════╝\n"}
+{"level":"info","message":"🏠 LOCAL PROTOKOLLER BAŞLATILIYOR..."}
+{"level":"info","message":"🌍 GLOBAL PROTOKOLLER BAŞLATILIYOR..."}
+{"level":"info","message":"🔗 P2P SENKRONİZASYON BAŞLATILIYOR..."}
+{"level":"info","message":"P2P Sync başlatıldı (Node: 7305e8cf...)"}
+{"level":"info","message":"\n 🎉 HİBRİT SİSTEM AKTİF!\n\n LOCAL (127.0.0.1):\n ├── 2600 TCP  PTTP\n ├── 2601 UDP  ZRRPS\n └── 2602 TLS  PHTTPS\n\n GLOBAL (0.0.0.0):  \n ├── 2600 TCP  PTTP-GLOBAL\n ├── 2601 UDP  ZRRPS-GLOBAL\n ├── 2602 TLS  PHTTPS-GLOBAL\n ├── 2700 TCP  P2P-TCP\n └── 2701 UDP  P2P-UDP\n\n TEST LOCAL:  echo \"PTTP:260:1:{session}:teknoloji\" | nc 127.0.0.1 2600\n TEST GLOBAL: echo \"PTTP:260:1:{session}:teknoloji\" | nc localhost 2600\n"}
+{"level":"info","message":"🏠 LOCAL ZRRPS: 127.0.0.1:2601/udp ✅"}
+{"level":"info","message":"🌍 GLOBAL ZRRPS: 0.0.0.0:2601/udp ✅"}
+{"level":"info","message":"P2P UDP: 0.0.0.0:2701 ✅"}
+{"level":"info","message":"🏠 LOCAL PTTP: 127.0.0.1:2600 ✅ (39 nodes registered)"}
+{"level":"info","message":"   Test: echo \"PTTP:260:1:e0e8702f8e08f4778cfb84bdd6bd8aa7:teknoloji\" | nc 127.0.0.1 2600"}
+{"level":"info","message":"🔒 PHTTPS ✅ 127.0.0.1:2602 ✅ (TLS encrypted)"}
+{"level":"info","message":"   Test: echo \"PHTTPS:260:1:eef892837c4aa802788848f95f155bd1:teknoloji\" | nc 127.0.0.1 2602"}
+{"level":"info","message":"🌍 GLOBAL PTTP: 0.0.0.0:2600 ✅ (0 known nodes)"}
+{"level":"info","message":"   Test: echo \"PTTP:260:1:54dd86f319d5f0cea4ec3de7f7cdcf85:teknoloji\" | nc localhost 2600"}
+{"level":"info","message":"🔒 GLOBAL PHTTPS: 0.0.0.0:2602 TLS ✅"}
+{"level":"info","message":"P2P TCP: 0.0.0.0:2700 ✅"}
+{"level":"info","message":"\n ╔══════════════════════════════════════════════════════╗\n ║     DOMAIN+ v26.2 LOCAL + GLOBAL HİBRİT SYSTEM       ║\n ╚══════════════════════════════════════════════════════╝\n"}
+{"level":"info","message":"🏠 LOCAL PROTOKOLLER BAŞLATILIYOR..."}
+{"level":"info","message":"🌍 GLOBAL PROTOKOLLER BAŞLATILIYOR..."}
+{"level":"info","message":"🔗 P2P SENKRONİZASYON BAŞLATILIYOR..."}
+{"level":"info","message":"P2P Sync başlatıldı (Node: b9d7b42f...)"}
+{"level":"info","message":"\n 🎉 HİBRİT SİSTEM AKTİF!\n\n LOCAL (127.0.0.1):\n ├── 2600 TCP  PTTP\n ├── 2601 UDP  ZRRPS\n └── 2602 TLS  PHTTPS\n\n GLOBAL (0.0.0.0):  \n ├── 2600 TCP  PTTP-GLOBAL\n ├── 2601 UDP  ZRRPS-GLOBAL\n ├── 2602 TLS  PHTTPS-GLOBAL\n ├── 2700 TCP  P2P-TCP\n └── 2701 UDP  P2P-UDP\n\n TEST LOCAL:  echo \"PTTP:260:1:{session}:teknoloji\" | nc 127.0.0.1 2600\n TEST GLOBAL: echo \"PTTP:260:1:{session}:teknoloji\" | nc localhost 2600\n"}
+{"level":"info","message":"🏠 LOCAL ZRRPS: 127.0.0.1:2601/udp ✅"}
+{"level":"info","message":"🌍 GLOBAL ZRRPS: 0.0.0.0:2601/udp ✅"}
+{"level":"info","message":"P2P UDP: 0.0.0.0:2701 ✅"}
+{"level":"info","message":"🏠 LOCAL PTTP: 127.0.0.1:2600 ✅ (39 nodes registered)"}
+{"level":"info","message":"   Test: echo \"PTTP:260:1:0b483a8831f03d8319442bcc9dd4d221:teknoloji\" | nc 127.0.0.1 2600"}
+{"level":"info","message":"🔒 PHTTPS ✅ 127.0.0.1:2602 ✅ (TLS encrypted)"}
+{"level":"info","message":"   Test: echo \"PHTTPS:260:1:911ff974c7d602bd01fe88ff2c631bf1:teknoloji\" | nc 127.0.0.1 2602"}
+{"level":"info","message":"🌍 GLOBAL PTTP: 0.0.0.0:2600 ✅ (0 known nodes)"}
+{"level":"info","message":"   Test: echo \"PTTP:260:1:1d52fa228a947dfd49d93162456ad5b8:teknoloji\" | nc localhost 2600"}
+{"level":"info","message":"🔒 GLOBAL PHTTPS: 0.0.0.0:2602 TLS ✅"}
+{"level":"info","message":"P2P TCP: 0.0.0.0:2700 ✅"}
+{"level":"error","message":"MongoDB connection failed:"}
+{"level":"error","message":"MongoDB connection failed:"}
+{"level":"warn","message":"MongoDB connection failed, using JSON DB only:"}
+{"level":"info","message":"JSON DB mode: ENABLED"}
+{"level":"warn","message":"MongoDB sync failed, using JSON DB only:"}
+{"level":"warn","message":"MongoDB connection failed, using JSON DB only:"}
+{"level":"info","message":"JSON DB mode: ENABLED"}
+{"level":"warn","message":"MongoDB sync failed, using JSON DB only:"}
+{"level":"info","message":"ZRRPS: 0.0.0.0:2601/udp"}
+{"level":"info","message":"PTTP: 0.0.0.0:2600"}
+{"level":"info","message":"🚀 Domain+ Server: 0.0.0.0:8080"}
+{"level":"info","message":"   MongoDB: mongodb://localhost:27017/domainplus"}
+{"level":"info","message":"   Max Depth: 6"}
+{"level":"info","message":"   Subdomain Routing: ENABLED"}
+{"level":"info","message":{"host":"127.0.0.1:8080","ip":"127.0.0.1","method":"GET","path":"/static/style.css"}}
+{"level":"info","message":{"host":"127.0.0.1:8080","ip":"127.0.0.1","method":"GET","path":"/favicon.ico"}}
+{"level":"info","message":{"host":"127.0.0.1:8080","ip":"127.0.0.1","method":"GET","path":"/teknoloji"}}
+{"level":"warn","message":"MongoDB connection failed, using JSON DB only:"}
+{"level":"info","message":"JSON DB mode: ENABLED"}
+{"level":"warn","message":"MongoDB sync failed, using JSON DB only:"}
+{"level":"info","message":"ZRRPS: 0.0.0.0:2601/udp"}
+{"level":"info","message":"PTTP: 0.0.0.0:2600"}
+{"level":"info","message":"🚀 Domain+ Server: 0.0.0.0:8080"}
+{"level":"info","message":"   MongoDB: mongodb://localhost:27017/domainplus"}
+{"level":"info","message":"   Max Depth: 6"}
+{"level":"info","message":"   Subdomain Routing: ENABLED"}
+{"level":"info","message":{"host":"localhost:8080","ip":"127.0.0.1","method":"GET","path":"/static/style.css"}}
+{"level":"info","message":{"host":"localhost:8080","ip":"127.0.0.1","method":"GET","path":"/favicon.ico"}}
+{"level":"info","message":{"host":"test.localhost:8080","ip":"127.0.0.1","method":"GET","path":"/static/style.css"}}
+{"level":"info","message":{"host":"test.localhost:8080","ip":"127.0.0.1","method":"GET","path":"/favicon.ico"}}
+{"level":"info","message":{"host":"python.yazilim.teknoloji.localhost:8080","ip":"127.0.0.1","method":"GET","path":"/static/style.css"}}
+{"level":"info","message":{"host":"python.yazilim.teknoloji.localhost:8080","ip":"127.0.0.1","method":"GET","path":"/favicon.ico"}}
+{"level":"info","message":{"host":"python.yazilim.teknoloji.localhost:8080","ip":"127.0.0.1","method":"GET","path":"/yazilim"}}
+{"level":"warn","message":"MongoDB connection failed, using JSON DB only:"}
+{"level":"info","message":"JSON DB mode: ENABLED"}
+{"level":"warn","message":"MongoDB connection failed, using JSON DB only:"}
+{"level":"info","message":"JSON DB mode: ENABLED"}
+{"level":"warn","message":"MongoDB sync failed, using JSON DB only:"}
+{"level":"warn","message":"DNS sync failed:"}
+{"level":"info","message":"DNS watcher started"}
+{"level":"info","message":"ZRRPS: 0.0.0.0:2601/udp"}
+{"level":"info","message":"PTTP: 0.0.0.0:2600"}
+{"level":"info","message":"🚀 Domain+ Server: 0.0.0.0:8080"}
+{"level":"info","message":"   MongoDB: mongodb://localhost:27017/domainplus"}
+{"level":"info","message":"   Max Depth: 6"}
+{"level":"info","message":"   Subdomain Routing: ENABLED"}
+{"level":"info","message":"   Real-time DNS: ENABLED"}
+{"level":"warn","message":"MongoDB connection failed, using JSON DB only:"}
+{"level":"info","message":"JSON DB mode: ENABLED"}
+{"level":"warn","message":"MongoDB sync failed, using JSON DB only:"}
+{"level":"warn","message":"DNS sync failed:"}
+{"level":"info","message":"DNS watcher started"}
+{"level":"info","message":"ZRRPS: 0.0.0.0:2601/udp"}
+{"level":"info","message":"PTTP: 0.0.0.0:2600"}
+{"level":"info","message":"🚀 Domain+ Server: 0.0.0.0:8080"}
+{"level":"info","message":"   MongoDB: mongodb://localhost:27017/domainplus"}
+{"level":"info","message":"   Max Depth: 6"}
+{"level":"info","message":"   Subdomain Routing: ENABLED"}
+{"level":"info","message":"   Real-time DNS: ENABLED"}
+{"level":"info","message":{"host":"test.localhost:8080","ip":"127.0.0.1","method":"GET","path":"/static/style.css"}}
+{"level":"info","message":{"host":"test.localhost:8080","ip":"127.0.0.1","method":"GET","path":"/favicon.ico"}}
+{"level":"info","message":{"host":"test.localhost:8080","ip":"127.0.0.1","method":"GET","path":"/static/style.css"}}
+{"level":"info","message":{"host":"test.localhost:8080","ip":"127.0.0.1","method":"GET","path":"/static/style.css"}}
+{"level":"info","message":{"host":"test.localhost:8080","ip":"127.0.0.1","method":"GET","path":"/static/style.css"}}
+{"level":"info","message":{"host":"test.localhost:8080","ip":"127.0.0.1","method":"GET","path":"/static/style.css"}}
+{"level":"info","message":{"host":"test.localhost:8080","ip":"127.0.0.1","method":"GET","path":"/static/style.css"}}
+{"level":"info","message":{"host":"test.localhost:8080","ip":"127.0.0.1","method":"GET","path":"/static/style.css"}}
+{"level":"info","message":{"host":"test.localhost:8080","ip":"127.0.0.1","method":"GET","path":"/static/style.css"}}
+{"level":"info","message":{"host":"alt.derin.deneme.test.localhost:8080","ip":"127.0.0.1","method":"GET","path":"/static/style.css"}}
+{"level":"info","message":{"host":"alt.derin.deneme.test.localhost:8080","ip":"127.0.0.1","method":"GET","path":"/favicon.ico"}}
+{"level":"info","message":{"host":"57c4-46-2-96-86.ngrok-free.app","ip":"127.0.0.1","method":"GET","path":"/static/style.css"}}
+{"level":"info","message":{"host":"57c4-46-2-96-86.ngrok-free.app","ip":"127.0.0.1","method":"GET","path":"/favicon.ico"}}

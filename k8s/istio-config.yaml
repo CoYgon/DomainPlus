@@ -1,0 +1,161 @@
+apiVersion: networking.istio.io/v1beta1
+kind: PeerAuthentication
+metadata:
+  name: domainplus-mtls
+  namespace: domain-system
+spec:
+  mtls:
+    mode: STRICT
+---
+apiVersion: networking.istio.io/v1beta1
+kind: DestinationRule
+metadata:
+  name: domainplus-destination
+  namespace: domain-system
+spec:
+  host: domainplus
+  trafficPolicy:
+    tls:
+      mode: ISTIO_MUTUAL
+    connectionPool:
+      tcp:
+        maxConnections: 1000
+      http:
+        h2UpgradePolicy: UPGRADE
+        http1MaxPendingRequests: 1000
+        http2MaxRequests: 1000
+    loadBalancer:
+      simple: LEAST_REQUEST
+    outlierDetection:
+      consecutive5xxErrors: 5
+      interval: 30s
+      baseEjectionTime: 30s
+      maxEjectionPercent: 50
+  subsets:
+  - name: v1
+    labels:
+      version: v26
+---
+apiVersion: networking.istio.io/v1alpha3
+kind: VirtualService
+metadata:
+  name: domainplus-virtualservice
+  namespace: domain-system
+spec:
+  hosts:
+  - "domainplus"
+  - "domainplus.domain-system.svc.cluster.local"
+  - "*.domain.com"
+  http:
+  - match:
+    - uri:
+        prefix: /api/
+    route:
+    - destination:
+        host: domainplus
+        port:
+          number: 8080
+        subset: v1
+    retries:
+      attempts: 3
+      perTryTimeout: 2s
+      retryOn: connect-failure,refused-stream,unavailable,cancelled,retriable-status-codes
+    timeout: 10s
+    corsPolicy:
+      allowOrigins:
+      - regex: ".*"
+      allowMethods:
+      - GET
+      - POST
+      - PUT
+      - DELETE
+      - PATCH
+      allowHeaders:
+      - "*"
+      exposeHeaders:
+      - "*"
+      maxAge: 86400s
+  - match:
+    - port: 2600
+    route:
+    - destination:
+        host: domainplus
+        port:
+          number: 2600
+        subset: v1
+  - match:
+    - port: 2602
+    route:
+    - destination:
+        host: domainplus
+        port:
+          number: 2602
+        subset: v1
+  tcp:
+  - match:
+    - port: 2601
+    route:
+    - destination:
+        host: domainplus
+        port:
+          number: 2601
+        subset: v1
+---
+apiVersion: networking.istio.io/v1alpha3
+kind: Gateway
+metadata:
+  name: domainplus-gateway
+  namespace: domain-system
+spec:
+  selector:
+    istio: ingressgateway
+  servers:
+  - port:
+      number: 443
+      name: https
+      protocol: HTTPS
+    tls:
+      mode: MUTUAL
+      credentialName: domainplus-certs
+    hosts:
+    - "*.domain.com"
+    - "domain.com"
+  - port:
+      number: 80
+      name: http
+      protocol: HTTP
+    hosts:
+    - "*.domain.com"
+    - "domain.com"
+    tls:
+      httpsRedirect: true
+---
+apiVersion: networking.istio.io/v1alpha3
+kind: ServiceEntry
+metadata:
+  name: external-redis
+  namespace: domain-system
+spec:
+  hosts:
+  - redis.external.svc
+  ports:
+  - number: 6379
+    name: tcp-redis
+    protocol: TCP
+  location: MESH_EXTERNAL
+  resolution: DNS
+---
+apiVersion: networking.istio.io/v1alpha3
+kind: ServiceEntry
+metadata:
+  name: external-mongodb
+  namespace: domain-system
+spec:
+  hosts:
+  - mongo.external.svc
+  ports:
+  - number: 27017
+    name: tcp-mongo
+    protocol: TCP
+  location: MESH_EXTERNAL
+  resolution: DNS

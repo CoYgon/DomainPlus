@@ -1,0 +1,96 @@
+{
+  "domain.com": {
+    "owner": "root",
+    "allowed_ports": [8080],
+    "children": {
+      "api": {
+        "owner": "dev-ops",
+        "allowed_ports": [443, 8080],
+        "children": {
+          "v1": { "owner": "api-team", "allowed_ports": [8080], "children": {} },
+          "v2": { "owner": "api-team", "allowed_ports": [8080], "children": {} }
+        }
+      },
+      "dev": {
+        "owner": "developer",
+        "allowed_ports": [3000, 8080],
+        "children": {
+          "staging": { "owner": "qa-team", "allowed_ports": [8080], "children": {} },
+          "beta": { "owner": "qa-team", "allowed_ports": [8080], "children": {} }
+        }
+      },
+      "teknoloji": {
+        "owner": "tech",
+        "allowed_ports": [8080],
+        "children": {
+          "yazilim": {
+            "owner": "soft",
+            "allowed_ports": [8080],
+            "children": {
+              "python": { "owner": "python-dev", "allowed_ports": [8080], "children": {} },
+              "javascript": { "owner": "js-dev", "allowed_ports": [8080], "children": {} },
+              "go": { "owner": "go-dev", "allowed_ports": [8080], "children": {} },
+              "rust": { "owner": "rust-dev", "allowed_ports": [8080], "children": {} },
+              "mobile": { "owner": "app-dev", "allowed_ports": [8080, 19000], "children": {} }
+            }
+          },
+          "bulut": {
+            "owner": "cloud-admin",
+            "allowed_ports": [8080],
+            "children": {
+              "aws": { "owner": "infra", "allowed_ports": [443], "children": {} },
+              "azure": { "owner": "infra", "allowed_ports": [443], "children": {} },
+              "kubernetes": { "owner": "k8s-admin", "allowed_ports": [6443], "children": {} }
+            }
+          },
+          "guvenlik": {
+            "owner": "sec-team",
+            "allowed_ports": [8080],
+            "children": {
+              "soc": { "owner": "analyst", "allowed_ports": [8080], "children": {} },
+              "pentest": { "owner": "red-team", "allowed_ports": [8080], "children": {} }
+            }
+          }
+        }
+      },
+      "kurumsal": {
+        "owner": "admin",
+        "allowed_ports": [80],
+        "children": {
+          "insan-kaynaklari": { "owner": "hr-mgr", "allowed_ports": [8080], "children": {} },
+          "pazarlama": { "owner": "mkt-mgr", "allowed_ports": [8080], "children": {} },
+          "satis": { "owner": "sales-mgr", "allowed_ports": [8080], "children": {} },
+          "muhasebe": { "owner": "finance", "allowed_ports": [8080], "children": {} }
+        }
+      },
+      "test": {
+        "owner": "test",
+        "allowed_ports": [8080],
+        "children": {
+          "unit": { "owner": "qa", "allowed_ports": [8080], "children": {} },
+          "integration": { "owner": "qa", "allowed_ports": [8080], "children": {} },
+          "sandbox": { "owner": "sand-user", "allowed_ports": [8080], "children": {} }
+        }
+      },
+      "servisler": {
+        "owner": "sys-admin",
+        "allowed_ports": [8080],
+        "children": {
+          "mail": { "owner": "mail-admin", "allowed_ports": [25, 587], "children": {} },
+          "vpn": { "owner": "net-admin", "allowed_ports": [1194], "children": {} },
+          "monitor": { "owner": "dev-ops", "allowed_ports": [9090], "children": {} },
+          "git": { "owner": "git-admin", "allowed_ports": [22, 443], "children": {} },
+          "db": { "owner": "dba", "allowed_ports": [5432, 3306], "children": {} }
+        }
+      },
+      "destek": {
+        "owner": "support-lead",
+        "allowed_ports": [8080],
+        "children": {
+          "yardim": { "owner": "agent", "allowed_ports": [8080], "children": {} },
+          "dokumantasyon": { "owner": "writer", "allowed_ports": [8080], "children": {} }
+        }
+      }
+    }
+  }
+}

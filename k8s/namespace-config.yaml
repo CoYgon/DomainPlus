@@ -1,0 +1,34 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: domain-system
+  labels:
+    name: domain-system
+    environment: production
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: domainplus-config
+  namespace: domain-system
+data:
+  ROOT_DOMAIN: "domain.com"
+  MAX_SUBDOMAIN_DEPTH: "6"
+  PROTOCOL_PTTP_PORT: "2600"
+  PROTOCOL_ZRRPS_PORT: "2601"
+  PROTOCOL_PHTTPS_PORT: "2602"
+  HTTP_PORT: "8080"
+  MONITORING_PORT: "9090"
+  LOG_LEVEL: "info"
+  CACHE_TIMEOUT: "60000"
+---
+apiVersion: v1
+kind: Secret
+metadata:
+  name: domainplus-secrets
+  namespace: domain-system
+type: Opaque
+stringData:
+  MONGODB_URI: "mongodb://mongo:27017/domainplus"
+  REDIS_PASSWORD: "CHANGE_ME_IN_PRODUCTION"
+  JWT_SECRET: "CHANGE_ME_IN_PRODUCTION"

@@ -1,0 +1,79 @@
+apiVersion: security.istio.io/v1beta1
+kind: AuthorizationPolicy
+metadata:
+  name: domainplus-auth
+  namespace: domain-system
+spec:
+  selector:
+    matchLabels:
+      app: domainplus
+  rules:
+  - from:
+    - source:
+        principals: ["cluster.local/ns/domain-system/sa/domainplus"]
+    to:
+    - operation:
+        methods: ["GET", "POST", "PUT", "DELETE"]
+        paths: ["/api/*"]
+  - from:
+    - source:
+        principals: ["*"]
+    to:
+    - operation:
+        methods: ["GET"]
+        paths: ["/health", "/healthz", "/ready"]
+---
+apiVersion: security.istio.io/v1beta1
+kind: RequestAuthentication
+metadata:
+  name: domainplus-jwt
+  namespace: domain-system
+spec:
+  selector:
+    matchLabels:
+      app: domainplus
+  jwtRules:
+  - issuer: "domainplus@cluster"
+    audiences:
+    - "domainplus-api"
+    forwardOriginalToken: true
+    preserveExistingClaimsOnFailure: true
+    provider:
+      name: domainplus-jwt-provider
+---
+apiVersion: security.istio.io/v1beta1
+kind: PeerAuthentication
+metadata:
+  name: domainplus-strict-mtls
+  namespace: domain-system
+spec:
+  selector:
+    matchLabels:
+      app: domainplus
+  mtls:
+    mode: STRICT
+---
+apiVersion: telemetry.istio.io/v1alpha1
+kind: Telemetry
+metadata:
+  name: domainplus-telemetry
+  namespace: domain-system
+spec:
+  tracing:
+  - providers:
+    - name: jaeger
+    randomSamplingPercentage: 10.0
+    useRequestIdForTraceSampling: true
+  metrics:
+  - providers:
+    - name: prometheus
+    overrides:
+    - match:
+        mode: CLIENT_AND_SERVER
+        metric: request-duration
+      disabled: false
+      tagOverrides:
+        destination_workload:
+          operation: UPSERT
+        response_code:
+          operation: UPSERT

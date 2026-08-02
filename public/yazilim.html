@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yazılım | Domain+</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <style>
+    body {
+      background: linear-gradient(135deg, #0a0a0f 0%, #0f0f1a 100%);
+    }
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: radial-gradient(ellipse at 70% 20%, rgba(0, 245, 255, 0.08) 0%, transparent 50%);
+      pointer-events: none;
+      z-index: -1;
+    }
+    .breadcrumb {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 40px;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+    .breadcrumb a { color: var(--accent-cyan); }
+    .breadcrumb span { color: var(--accent-purple); }
+    .header { text-align: center; margin-bottom: 50px; }
+    .header-icon { font-size: 4rem; margin-bottom: 15px; }
+    .header h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      background: linear-gradient(135deg, var(--accent-cyan), var(--accent-green));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 10px;
+    }
+    .header p { color: var(--text-secondary); font-size: 1.1rem; }
+    .domain-badge {
+      display: inline-block;
+      background: var(--bg-card);
+      border: 1px solid var(--accent-cyan);
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.9rem;
+      color: var(--accent-cyan);
+      margin-top: 15px;
+    }
+    .languages { margin-top: 40px; }
+    .languages h2 { font-size: 1.3rem; margin-bottom: 20px; }
+    .lang-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 16px;
+    }
+    .lang-card {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 16px 20px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      transition: all 0.3s;
+      text-decoration: none;
+      color: var(--text-primary);
+    }
+    .lang-card:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--accent-cyan);
+      transform: translateY(-3px);
+    }
+    .lang-card .icon { font-size: 1.8rem; }
+    .lang-card .name { font-weight: 500; }
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 40px;
+      padding: 12px 24px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      color: var(--text-secondary);
+      transition: all 0.3s;
+    }
+    .back-link:hover {
+      border-color: var(--accent-cyan);
+      color: var(--accent-cyan);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="/">Ana Sayfa</a> <span>›</span>
+      <a href="/teknoloji">Teknoloji</a> <span>›</span>
+      <span>Yazılım</span>
+    </div>
+
+    <div class="header">
+      <div class="header-icon">💾</div>
+      <h1>Yazılım Geliştirme</h1>
+      <p>Python, JavaScript, Go, Rust ve daha fazlası</p>
+      <div class="domain-badge">yazilim.teknoloji.domain.com</div>
+    </div>
+
+    <div class="languages">
+      <h2>Programlama Dilleri</h2>
+      <div class="lang-grid">
+        <a href="/python" class="lang-card">
+          <span class="icon">🐍</span>
+          <span class="name">Python</span>
+        </a>
+        <a href="/javascript" class="lang-card">
+          <span class="icon">📜</span>
+          <span class="name">JavaScript</span>
+        </a>
+        <a href="/go" class="lang-card">
+          <span class="icon">🔷</span>
+          <span class="name">Go</span>
+        </a>
+        <a href="/rust" class="lang-card">
+          <span class="icon">🦀</span>
+          <span class="name">Rust</span>
+        </a>
+        <a href="/mobile" class="lang-card">
+          <span class="icon">📱</span>
+          <span class="name">Mobile</span>
+        </a>
+      </div>
+    </div>
+
+    <a href="/teknoloji" class="back-link">← Teknoloji'ye Dön</a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Domain+ v26 - Hoş Geldiniz</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg-dark: #0a0a0f;
+      --bg-card: #12121a;
+      --bg-card-hover: #1a1a25;
+      --accent-cyan: #00f5ff;
+      --accent-purple: #a855f7;
+      --accent-green: #10b981;
+      --accent-orange: #f97316;
+      --text-primary: #f0f0f5;
+      --text-secondary: #8888a0;
+      --border-color: #2a2a3a;
+    }
+
+    body {
+      font-family: 'Outfit', sans-serif;
+      background: var(--bg-dark);
+      color: var(--text-primary);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: 
+        radial-gradient(ellipse at 20% 20%, rgba(0, 245, 255, 0.08) 0%, transparent 50%),
+        radial-gradient(ellipse at 80% 80%, rgba(168, 85, 247, 0.08) 0%, transparent 50%);
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .logo {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 3rem;
+      font-weight: 700;
+      background: linear-gradient(135deg, var(--accent-cyan), var(--accent-purple));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 10px;
+      letter-spacing: -2px;
+    }
+
+    .tagline {
+      color: var(--text-secondary);
+      font-size: 1.1rem;
+      font-weight: 300;
+    }
+
+    .version {
+      display: inline-block;
+      background: var(--bg-card);
+      border: 1px solid var(--accent-cyan);
+      color: var(--accent-cyan);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      margin-top: 15px;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+      margin-bottom: 40px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 24px;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--accent-cyan), var(--accent-purple));
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent-cyan);
+      box-shadow: 0 20px 40px rgba(0, 245, 255, 0.1);
+    }
+
+    .card:hover::before {
+      opacity: 1;
+    }
+
+    .card-icon {
+      font-size: 2rem;
+      margin-bottom: 15px;
+    }
+
+    .card-title {
+      font-size: 1.25rem;
+      font-weight: 500;
+      margin-bottom: 8px;
+      color: var(--text-primary);
+    }
+
+    .card-desc {
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      margin-top: 15px;
+    }
+
+    .status-badge.active {
+      background: rgba(16, 185, 129, 0.15);
+      color: var(--accent-green);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+    }
+
+    .status-badge::before {
+      content: '';
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: currentColor;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.5; }
+    }
+
+    .protocols-section {
+      margin-bottom: 40px;
+    }
+
+    .section-title {
+      font-size: 1.5rem;
+      font-weight: 500;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-title span {
+      color: var(--accent-cyan);
+    }
+
+    .protocol-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+    }
+
+    .protocol-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      transition: all 0.3s;
+    }
+
+    .protocol-card:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--accent-purple);
+    }
+
+    .protocol-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+    }
+
+    .protocol-icon.tcp { background: rgba(0, 245, 255, 0.15); }
+    .protocol-icon.udp { background: rgba(249, 115, 22, 0.15); }
+    .protocol-icon.tls { background: rgba(168, 85, 247, 0.15); }
+
+    .protocol-info h3 {
+      font-size: 1rem;
+      font-weight: 500;
+      margin-bottom: 4px;
+    }
+
+    .protocol-info p {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+
+    .protocol-port {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      color: var(--accent-cyan);
+      margin-top: 4px;
+    }
+
+    .domains-section {
+      margin-bottom: 40px;
+    }
+
+    .domain-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .domain-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 20px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      color: var(--text-primary);
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: all 0.3s;
+    }
+
+    .domain-link:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--accent-cyan);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(0, 245, 255, 0.1);
+    }
+
+    .domain-link .icon {
+      font-size: 1.2rem;
+    }
+
+    .terminal-section {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 24px;
+    }
+
+    .terminal-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 15px;
+    }
+
+    .terminal-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+    }
+
+    .terminal-dot.red { background: #ff5f57; }
+    .terminal-dot.yellow { background: #febc2e; }
+    .terminal-dot.green { background: #28c840; }
+
+    .terminal-title {
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+      margin-left: 10px;
+    }
+
+    .terminal-body {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.85rem;
+      line-height: 1.8;
+      color: var(--accent-green);
+    }
+
+    .terminal-body .cmd {
+      color: var(--accent-cyan);
+    }
+
+    .terminal-body .comment {
+      color: var(--text-secondary);
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 0;
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: var(--accent-cyan);
+      text-decoration: none;
+    }
+
+    @media (max-width: 768px) {
+      .logo { font-size: 2rem; }
+      .grid { grid-template-columns: 1fr; }
+      .protocol-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">Domain+</div>
+      <p class="tagline">Hibrit Ağ Yönetim ve Proxy Sistemi</p>
+      <span class="version">v26.2.0</span>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <div class="card-icon">🌐</div>
+        <h2 class="card-title">Subdomain Sistemi</h2>
+        <p class="card-desc">Sınırsız derinlikte iç içe subdomain zincirleme. Her alt domain otomatik olarak bir sayfaya yönlendirilir.</p>
+        <span class="status-badge active">Aktif</span>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🔐</div>
+        <h2 class="card-title">Özel Protokoller</h2>
+        <p class="card-desc">PTTP, ZRRPS, PHTTPS ve P2P senkronizasyon. HTTP'den bağımsız, özel ağ protokolleri ile çalışır.</p>
+        <span class="status-badge active">Aktif</span>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">☁️</div>
+        <h2 class="card-title">Hibrit Mimarı</h2>
+        <p class="card-desc">Hem local (127.0.0.1) hem global (0.0.0.0) bağlantı noktaları. Tek sistem, iki ortam.</p>
+        <span class="status-badge active">Aktif</span>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🛡️</div>
+        <h2 class="card-title">Güvenlik</h2>
+        <p class="card-desc">Rate limiting, input validation, CORS, security headers ve kriptografik kimlik doğrulama.</p>
+        <span class="status-badge active">Aktif</span>
+      </div>
+    </div>
+
+    <div class="protocols-section">
+      <h2 class="section-title"><span>▸</span> Protokoller</h2>
+      <div class="protocol-grid">
+        <div class="protocol-card">
+          <div class="protocol-icon tcp">📡</div>
+          <div class="protocol-info">
+            <h3>PTTP</h3>
+            <p>Domain doğrulama ve sorgulama</p>
+            <div class="protocol-port">2600 (TCP)</div>
+          </div>
+        </div>
+
+        <div class="protocol-card">
+          <div class="protocol-icon udp">🔔</div>
+          <div class="protocol-info">
+            <h3>ZRRPS</h3>
+            <p>Ping/pong canlılık kontrolü</p>
+            <div class="protocol-port">2601 (UDP)</div>
+          </div>
+        </div>
+
+        <div class="protocol-card">
+          <div class="protocol-icon tls">🔒</div>
+          <div class="protocol-info">
+            <h3>PHTTPS</h3>
+            <p>TLS şifreli güvenli bağlantı</p>
+            <div class="protocol-port">2602 (TLS)</div>
+          </div>
+        </div>
+
+        <div class="protocol-card">
+          <div class="protocol-icon tcp">🔗</div>
+          <div class="protocol-info">
+            <h3>P2P-TCP</h3>
+            <p>Eşler arası senkronizasyon</p>
+            <div class="protocol-port">2700 (TCP)</div>
+          </div>
+        </div>
+
+        <div class="protocol-card">
+          <div class="protocol-icon udp">🌊</div>
+          <div class="protocol-info">
+            <h3>P2P-UDP</h3>
+            <p>Peer keşfi ve broadcast</p>
+            <div class="protocol-port">2701 (UDP)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="domains-section">
+      <h2 class="section-title"><span>▸</span> Mevcut Domainler</h2>
+      <div class="domain-list">
+        <a href="/teknoloji" class="domain-link">
+          <span class="icon">💻</span>
+          <span>teknoloji.domain.com</span>
+        </a>
+        <a href="/test" class="domain-link">
+          <span class="icon">🧪</span>
+          <span>test.domain.com</span>
+        </a>
+        <a href="/yazilim" class="domain-link">
+          <span class="icon">💾</span>
+          <span>yazilim.domain.com</span>
+        </a>
+        <a href="/python" class="domain-link">
+          <span class="icon">🐍</span>
+          <span>python.domain.com</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="terminal-section">
+      <div class="terminal-header">
+        <span class="terminal-dot red"></span>
+        <span class="terminal-dot yellow"></span>
+        <span class="terminal-dot green"></span>
+        <span class="terminal-title">Terminal</span>
+      </div>
+      <div class="terminal-body">
+        <div><span class="cmd">$</span> nc 127.0.0.1 2600</div>
+        <div class="comment">// PTTP sorgu için</div>
+        <div><span class="cmd">$</span> nc -u 127.0.0.1 2601</div>
+        <div class="comment">// ZRRPS ping için</div>
+        <div><span class="cmd">$</span> echo "PTTP:260:1:{session}:teknoloji" | nc 127.0.0.1 2600</div>
+        <div class="comment">// Domain sorgulama</div>
+      </div>
+    </div>
+
+    <footer>
+      <p>Domain+ © 2026 | <a href="https://github.com">GitHub</a></p>
+    </footer>
+  </div>
+</body>
+</html>

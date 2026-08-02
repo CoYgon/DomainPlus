@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 - Sayfa Bulunamadı | Domain+</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <style>
+    .error-container {
+      max-width: 600px;
+      margin: 100px auto;
+      text-align: center;
+      padding: 40px;
+    }
+
+    .error-code {
+      font-size: 8rem;
+      font-weight: 700;
+      background: linear-gradient(135deg, #ff5f57, #febc2e);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      line-height: 1;
+      margin-bottom: 20px;
+    }
+
+    .error-title {
+      font-size: 1.5rem;
+      color: var(--text-primary);
+      margin-bottom: 15px;
+    }
+
+    .error-desc {
+      color: var(--text-secondary);
+      margin-bottom: 30px;
+    }
+
+    .error-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 24px;
+      background: var(--bg-card);
+      border: 1px solid var(--accent-cyan);
+      border-radius: 8px;
+      color: var(--accent-cyan);
+      text-decoration: none;
+      transition: all 0.3s;
+    }
+
+    .error-back:hover {
+      background: var(--accent-cyan);
+      color: var(--bg-dark);
+    }
+
+    .error-illustration {
+      font-size: 4rem;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="error-container">
+    <div class="error-illustration">🔍</div>
+    <div class="error-code">404</div>
+    <h1 class="error-title">Node Bulunamadı</h1>
+    <p class="error-desc">Aradığınız subdomain sistemde kayıtlı değil veya kaldırılmış olabilir.</p>
+    <a href="/" class="error-back">
+      <span>←</span> Ana Sayfaya Dön
+    </a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,65 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: domainplus
+  namespace: domain-system
+  labels:
+    app: domainplus
+    protocol: pttp
+  annotations:
+    description: "Domain+ Multi-Protocol Service (PTTP, ZRRPS, pHTTPS)"
+spec:
+  type: ClusterIP
+  selector:
+    app: domainplus
+  ports:
+  - name: pttp-tcp
+    port: 2600
+    targetPort: 2600
+    protocol: TCP
+  - name: zrrps-udp
+    port: 2601
+    targetPort: 2601
+    protocol: UDP
+  - name: phttps-tcp
+    port: 2602
+    targetPort: 2602
+    protocol: TCP
+  - name: http
+    port: 8080
+    targetPort: 8080
+    protocol: TCP
+  - name: prometheus
+    port: 9090
+    targetPort: 9090
+    protocol: TCP
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: domainplus-nodeport
+  namespace: domain-system
+  labels:
+    app: domainplus
+  annotations:
+    description: "Domain+ NodePort for external access"
+spec:
+  type: NodePort
+  selector:
+    app: domainplus
+  ports:
+  - name: pttp-node
+    port: 2600
+    targetPort: 2600
+    nodePort: 32600
+    protocol: TCP
+  - name: http-node
+    port: 8080
+    targetPort: 8080
+    nodePort: 30080
+    protocol: TCP
+  - name: prom-node
+    port: 9090
+    targetPort: 9090
+    nodePort: 30909
+    protocol: TCP

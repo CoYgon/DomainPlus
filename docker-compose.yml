@@ -1,0 +1,30 @@
+version: '3.8'
+services:
+  domainplus:
+    build: .
+    ports:
+      - "2600:2600"
+      - "2601:2601/udp"
+      - "2602:2602"
+      - "8080:8080"
+    env_file: .env
+    depends_on:
+      - redis
+      - mongo
+    volumes:
+      - ./db:/app/db
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+
+  mongo:
+    image: mongo:7
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+volumes:
+  mongo_data:

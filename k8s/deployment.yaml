@@ -1,0 +1,102 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: domainplus
+  namespace: domain-system
+  labels:
+    app: domainplus
+    version: v26
+    protocol: pttp
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: domainplus
+  template:
+    metadata:
+      labels:
+        app: domainplus
+        version: v26
+      annotations:
+        prometheus.io/scrape: "true"
+        prometheus.io/port: "9090"
+    spec:
+      containers:
+      - name: domainplus
+        image: domainplus:latest
+        imagePullPolicy: IfNotPresent
+        ports:
+        - name: pttp
+          containerPort: 2600
+          protocol: TCP
+        - name: zrrps
+          containerPort: 2601
+          protocol: UDP
+        - name: phttps
+          containerPort: 2602
+          protocol: TCP
+        - name: http
+          containerPort: 8080
+          protocol: TCP
+        - name: prometheus
+          containerPort: 9090
+          protocol: TCP
+        env:
+        - name: NODE_ENV
+          value: "production"
+        - name: PROTOCOL_PTTP_PORT
+          value: "2600"
+        - name: PROTOCOL_ZRRPS_PORT
+          value: "2601"
+        - name: PROTOCOL_PHTTPS_PORT
+          value: "2602"
+        - name: HTTP_PORT
+          value: "8080"
+        - name: MONITORING_PORT
+          value: "9090"
+        - name: REDIS_HOST
+          value: "redis.domain-system.svc.cluster.local"
+        - name: REDIS_PORT
+          value: "6379"
+        - name: MONGODB_URI
+          value: "mongodb://mongo.domain-system.svc.cluster.local:27017/domainplus"
+        - name: ROOT_DOMAIN
+          value: "domain.com"
+        - name: MAX_SUBDOMAIN_DEPTH
+          value: "6"
+        resources:
+          requests:
+            cpu: 100m
+            memory: 256Mi
+          limits:
+            cpu: 500m
+            memory: 1Gi
+        livenessProbe:
+          tcpSocket:
+            port: 2600
+          initialDelaySeconds: 15
+          periodSeconds: 20
+          failureThreshold: 3
+        readinessProbe:
+          httpGet:
+            path: /health
+            port: 8080
+          initialDelaySeconds: 5
+          periodSeconds: 10
+          failureThreshold: 3
+        lifecycle:
+          preStop:
+            exec:
+              command: ["/bin/sh", "-c", "sleep 10"]
+      affinity:
+        podAntiAffinity:
+          preferredDuringSchedulingIgnoredDuringExecution:
+          - weight: 100
+            podAffinityTerm:
+              labelSelector:
+                matchExpressions:
+                - key: app
+                  operator: In
+                  values:
+                  - domainplus
+              topologyKey: kubernetes.io/hostname

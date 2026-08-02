@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Python | Domain+</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <style>
+    body {
+      background: linear-gradient(135deg, #0a0a0f 0%, #0f0f1a 100%);
+    }
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: radial-gradient(ellipse at 50% 10%, rgba(255, 195, 0, 0.1) 0%, transparent 50%);
+      pointer-events: none;
+      z-index: -1;
+    }
+    .breadcrumb {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 40px;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+    .breadcrumb a { color: var(--accent-cyan); }
+    .breadcrumb span { color: var(--accent-purple); }
+    .header { text-align: center; margin-bottom: 50px; }
+    .header-icon { font-size: 5rem; margin-bottom: 15px; }
+    .header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      color: #FFD700;
+      margin-bottom: 10px;
+    }
+    .header p { color: var(--text-secondary); font-size: 1.1rem; }
+    .domain-badge {
+      display: inline-block;
+      background: var(--bg-card);
+      border: 1px solid #FFD700;
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.85rem;
+      color: #FFD700;
+      margin-top: 15px;
+    }
+    .terminal {
+      background: #0d0d12;
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 24px;
+      max-width: 600px;
+      margin: 30px auto;
+    }
+    .terminal-header {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 15px;
+    }
+    .terminal-dot { width: 12px; height: 12px; border-radius: 50%; }
+    .dot-red { background: #ff5f57; }
+    .dot-yellow { background: #febc2e; }
+    .dot-green { background: #28c840; }
+    .terminal-body {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.95rem;
+      color: #10b981;
+    }
+    .terminal-body .prompt { color: #FFD700; }
+    .terminal-body .output { color: var(--text-secondary); margin-top: 5px; }
+    .terminal-body .keyword { color: #a855f7; }
+    .terminal-body .string { color: #10b981; }
+    .terminal-body .func { color: #00f5ff; }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin-top: 40px;
+    }
+    .feature {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      transition: all 0.3s;
+    }
+    .feature:hover {
+      border-color: #FFD700;
+      transform: translateY(-3px);
+    }
+    .feature-icon { font-size: 2rem; margin-bottom: 10px; }
+    .feature-title { font-weight: 500; margin-bottom: 5px; }
+    .feature-desc { font-size: 0.85rem; color: var(--text-secondary); }
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 40px;
+      padding: 12px 24px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      color: var(--text-secondary);
+      transition: all 0.3s;
+    }
+    .back-link:hover {
+      border-color: var(--accent-cyan);
+      color: var(--accent-cyan);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="/">Ana Sayfa</a> <span>›</span>
+      <a href="/teknoloji">Teknoloji</a> <span>›</span>
+      <a href="/yazilim">Yazılım</a> <span>›</span>
+      <span>Python</span>
+    </div>
+
+    <div class="header">
+      <div class="header-icon">🐍</div>
+      <h1>Python</h1>
+      <p>Veri bilimi, yapay zeka, web geliştirme ve otomasyon</p>
+      <div class="domain-badge">python.yazilim.teknoloji.domain.com</div>
+    </div>
+
+    <div class="terminal">
+      <div class="terminal-header">
+        <span class="terminal-dot dot-red"></span>
+        <span class="terminal-dot dot-yellow"></span>
+        <span class="terminal-dot dot-green"></span>
+      </div>
+      <div class="terminal-body">
+        <div><span class="prompt">$</span> <span class="keyword">import</span> domain_plus</div>
+        <div><span class="prompt">$</span> dp = domain_plus.<span class="func">Node</span>(<span class="string">"python"</span>)</div>
+        <div><span class="prompt">$</span> dp.<span class="func">connect</span>()</div>
+        <div class="output">✓ Domain+ Python Node başarıyla bağlandı!</div>
+        <div class="output">✓ Protokol: PTTP:260</div>
+        <div class="output">✓ Port: 2600</div>
+      </div>
+    </div>
+
+    <div class="features">
+      <div class="feature">
+        <div class="feature-icon">📊</div>
+        <div class="feature-title">Veri Bilimi</div>
+        <div class="feature-desc">Pandas, NumPy, SciPy</div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🤖</div>
+        <div class="feature-title">Yapay Zeka</div>
+        <div class="feature-desc">TensorFlow, PyTorch</div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🌐</div>
+        <div class="feature-title">Web</div>
+        <div class="feature-desc">Django, Flask, FastAPI</div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">⚡</div>
+        <div class="feature-title">Otomasyon</div>
+        <div class="feature-desc">Scripting, CI/CD</div>
+      </div>
+    </div>
+
+    <a href="/yazilim" class="back-link">← Yazılım'a Dön</a>
+  </div>
+</body>
+</html>
